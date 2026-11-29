@@ -6,7 +6,7 @@ function correctResult(result, newValue, history) {
     const previousValue = result.value;
     result.value = newValue;
 
-    history.push({previousValue, newValue});
+    history.push({newValue});
 }
 
 const result = { id: 42, value: 12 };
